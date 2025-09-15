@@ -1,4 +1,4 @@
-# GH Payroll (sample)
+# Payroll (sample)
 
 This repository is a minimal Node.js + TypeScript payroll system scaffold with:
 - JWT auth
