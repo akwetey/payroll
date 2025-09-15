@@ -17,7 +17,7 @@ export async function generatePayslipPDF(payroll: IPayroll & { employee: IEmploy
   doc.fontSize(20).text('Payslip', { align: 'center' });
   doc.moveDown();
 
-  doc.fontSize(12).text(`Employee ID: ${payroll.employee.employeeId || ''}`);
+  doc.fontSize(12).text(`Employee ID: ${payroll.employee._id || ''}`);
   doc.text(`Name: ${(payroll.employee as any).user?.name || ''}`);
   doc.text(`Period: ${payroll.periodStart ? new Date(payroll.periodStart).toDateString() : ''} - ${payroll.periodEnd ? new Date(payroll.periodEnd).toDateString() : ''}`);
   doc.moveDown();
